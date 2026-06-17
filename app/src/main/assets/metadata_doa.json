@@ -1,0 +1,161 @@
+[
+  {
+    "id": "doa_01",
+    "imgSource": "sebelum_tidur",
+    "title": "Doa Sebelum Tidur",
+    "arabicText": "بِاسْمِكَ اللّٰهُمَّ اَحْيَا وَ بِاسْمِكَ اَمُوْتُ",
+    "indoText": "Bismika allaahumma aḫyaa wa bismika amuut(u)",
+    "translate": "Dengan nama-Mu ya Allah, aku hidup dan dengan nama-Mu aku mati",
+    "audioSource": "doa_sebelum_tidur",
+    "checkpoints": [
+      {
+        "index": 3,
+        "huruf": "س",
+        "tipe": "MAKHRAJ",
+        "feedback": "Suara desis huruf Sin (س) harus terdengar jelas ya."
+      },
+      {
+        "index": 14,
+        "huruf": "ٰ",
+        "tipe": "MAD",
+        "feedback": "Jangan lupa, bacaan 'Laa' di kata Allahumma harus panjang 2 harakat."
+      },
+      {
+        "index": 23,
+        "huruf": "ح",
+        "tipe": "MAKHRAJ",
+        "feedback": "Huruf Ha (ح) harus bersih dari tengah tenggorokan."
+      },
+      {
+        "index": 27,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Yaa' di akhir kata Ahya harus panjang 2 harakat."
+      },
+      {
+        "index": 46,
+        "huruf": "و",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Muu' pada kata Amuut harus panjang 2 harakat."
+      }
+    ]
+  },
+  {
+    "id": "doa_02",
+    "imgSource": "bangun_tidur",
+    "title": "Doa Bangun Tidur",
+    "arabicText": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ اَحْيَانَا بَعْدَ مَا اَمَاتَنَا وَاِلَيْهِ النُّشُوْرُ",
+    "indoText": "Alhamdulillaahil ladzii ahyaanaa ba‘da maa amaatanaa wa ilaihin nusyuur(u)",
+    "translate": "Segala puji bagi Allah yang menghidupkanku kembali setelah mematikanku dan hanya kepada-Nya akan bangkit",
+    "audioSource": "doa_bangun_tidur",
+    "checkpoints": [
+      {
+        "index": 4,
+        "huruf": "ح",
+        "tipe": "MAKHRAJ",
+        "feedback": "Pastikan suara 'Ha' bersih dari tenggorokan tengah."
+      },
+      {
+        "index": 23,
+        "huruf": "ذ",
+        "tipe": "MAKHRAJ",
+        "feedback": "Hati-hati, ujung lidah harus sedikit keluar untuk huruf Dzal (ذ)."
+      },
+      {
+        "index": 25,
+        "huruf": "ي",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Dzii' pada kata Alladzii harus panjang 2 harakat."
+      },
+      {
+        "index": 30,
+        "huruf": "ح",
+        "tipe": "MAKHRAJ",
+        "feedback": "Hati-hati, huruf Ha (ح) pada 'Ahyaanaa' juga harus bersih."
+      },
+      {
+        "index": 34,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Yaa' pada kata Ahyaanaa harus panjang 2 harakat."
+      },
+      {
+        "index": 37,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Naa' pada kata Ahyaanaa harus panjang 2 harakat."
+      },
+      {
+        "index": 41,
+        "huruf": "ع",
+        "tipe": "MAKHRAJ",
+        "feedback": "Pastikan suara huruf 'Ain (ع) terdengar jelas."
+      },
+      {
+        "index": 54,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Maa' pada kata Amaatanaa harus panjang 2 harakat."
+      },
+      {
+        "index": 59,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Naa' pada kata Amaatanaa harus panjang 2 harakat."
+      },
+      {
+        "index": 77,
+        "huruf": "ش",
+        "tipe": "MAKHRAJ",
+        "feedback": "Huruf Syin (ش) harus terdengar hembusan napasnya (menyebar)."
+      },
+      {
+        "index": 79,
+        "huruf": "و",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Syuu' pada kata Nusyuur harus panjang 2 harakat."
+      }
+    ]
+  },
+  {
+    "id": "doa_03",
+    "imgSource": "sebelum_makan",
+    "title": "Doa Sebelum Makan",
+    "arabicText": "اَللّٰهُمَّ بَارِكْ لَنَا فِيْمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+    "indoText": "Allaahumma baarik lanaa fiimaa razaqtanaa waqinaa ‘adzaaban naar(i)",
+    "translate": "Ya Allah, berkahilah apa yang telah Engkau anugerahkan kepada kami dan jagalah kami dari siksa neraka",
+    "audioSource": "doa_sebelum_makan",
+    "checkpoints": [
+      {
+        "index": 5,
+        "huruf": "ٰ",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Laa' pada Allahumma harus panjang 2 harakat."
+      },
+      {
+        "index": 14,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Jangan lupa panjangkan bacaan 'Baa' sebanyak 2 harakat."
+      },
+      {
+        "index": 37,
+        "huruf": "ق",
+        "tipe": "MAKHRAJ",
+        "feedback": "Huruf Qaf (ق) harus terdengar memantul atau Qolqolah."
+      },
+      {
+        "index": 55,
+        "huruf": "ذ",
+        "tipe": "MAKHRAJ",
+        "feedback": "Hati-hati, huruf Dzal (ذ) harus dibaca lembut dengan ujung lidah sedikit keluar."
+      },
+      {
+        "index": 66,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Naa' pada An-Naar harus panjang 2 harakat."
+      }
+    ]
+  }
+]

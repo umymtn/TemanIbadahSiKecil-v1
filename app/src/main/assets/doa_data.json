@@ -1,0 +1,151 @@
+[
+  {
+    "imgSource": "sebelum_tidur",
+    "title": "Doa Sebelum Tidur",
+    "arabicText": "بِسْمِكَ اللّٰهُمَّ أَحْيَا وَ بِسْمِكَ أَمُوْتُ",
+    "indoText": "Bismika allaahumma aḫyaa wa bismika amuut(u)",
+    "translate": "Dengan nama-Mu ya Allah, aku hidup dan dengan nama-Mu aku mati",
+    "audioSource": "doa_sebelum_tidur"
+  },
+  {
+    "imgSource": "bangun_tidur",
+    "title": "Doa Bangun Tidur",
+    "arabicText": "الْحَمْدُ لِلّٰهِ الَّذِيْ أَحْيَانَا بَعْدَمَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ",
+    "indoText": "Alhamdulillaahil ladzii ahyaanaa ba‘da maa amaatanaa wa ilaihin nusyuur(u)",
+    "translate": "Segala puji bagi Allah yang menghidupkanku kembali setelah mematikanku dan hanya kepada-Nya akan bangkit",
+    "audioSource": "doa_bangun_tidur"
+  },
+  {
+    "imgSource": "sebelum_makan",
+    "title": "Doa Sebelum Makan",
+    "arabicText": "اَللّٰهُمَّ بَارِكْ لَنَا فِيْمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+    "indoText": "Allaahumma baarik lanaa fiimaa razaqtanaa waqinaa ‘adzaaban naar(i)",
+    "translate": "Ya Allah, berkahilah apa yang telah Engkau anugerahkan kepada kami dan jagalah kami dari siksa neraka",
+    "audioSource": "doa_sebelum_makan"
+  },
+  {
+    "imgSource": "setelah_makan",
+    "title": "Doa Setelah Makan",
+    "arabicText": "الْحَمْدُ لِلّٰهِ الَّذِيْ أَطْعَمَنَا وَسَقَــــانَا وَجَعَلَنَا مِنَ الْمُسْلِمِيْنَ",
+    "indoText": "Alhamdulillaahilladzii ath‘amanaa wa saqaanaa wa ja‘alanaa minal muslimiin(a)",
+    "translate": "Segala puji bagi Allah yang telah memberi kami makan dan minum, serta menjadikan kami sebagai orang-orang yang berserah diri",
+    "audioSource": "doa_setelah_makan"
+  },
+  {
+    "imgSource": "masuk_km",
+    "title": "Doa Masuk Kamar Mandi",
+    "arabicText": "اللّٰهُمَّ إِنِّيْ أَعُوْذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "indoText": "Allaahumma innii a‘uudzu bika minal khubutsi wal khabaaits(i)",
+    "translate": "Dengan nama Allah, ya Allah, aku berlindung kepada-Mu dari godaan setan laki-laki dan setan perempuan (sesuatu yang keji dan menjijikkan)",
+    "audioSource": "doa_masuk_km"
+  },
+  {
+    "imgSource": "keluar_km",
+    "title": "Doa Keluar Kamar Mandi",
+    "arabicText": "غُفْرَانَكَ الْحَمْدُ لِلّٰهِ الَّذِيْ أَذْهَبَ عَنِّيْ الْأَذَى وَعَافَانِيْ",
+    "indoText": "Ghufraanaka alhamdulillaahil-ladzii adzhaba ‘annil adzaa wa ‘aafaanii",
+    "translate": "Dengan mengharap ampunan-Mu, segala puji bagi Allah yang telah menghilangkan penyakit dari tubuhku dan menyehatkan aku",
+    "audioSource": "doa_keluar_km"
+  },
+
+  {
+    "id": "doa_04",
+    "imgSource": "setelah_makan",
+    "title": "Doa Setelah Makan",
+    "arabicText": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ اَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِيْنَ",
+    "indoText": "Alhamdulillaahilladzii ath‘amanaa wa saqaanaa wa ja‘alanaa minal muslimiin(a)",
+    "translate": "Segala puji bagi Allah yang telah memberi kami makan dan minum, serta menjadikan kami sebagai orang-orang yang berserah diri",
+    "audioSource": "doa_setelah_makan",
+    "checkpoints": [
+      {
+        "index": 4,
+        "huruf": "ح",
+        "tipe": "MAKHRAJ",
+        "feedback": "Pastikan suara huruf Ha (ح) bersih dari tengah tenggorokan."
+      },
+      {
+        "index": 23,
+        "huruf": "ذ",
+        "tipe": "MAKHRAJ",
+        "feedback": "Ujung lidah harus sedikit keluar ya untuk huruf Dzal (ذ)."
+      },
+      {
+        "index": 30,
+        "huruf": "ط",
+        "tipe": "MAKHRAJ",
+        "feedback": "Huruf Tha (ط) harus terdengar tebal dan mantul (Qolqolah)."
+      },
+      {
+        "index": 46,
+        "huruf": "ا",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Qaa' harus panjang 2 harakat."
+      },
+      {
+        "index": 55,
+        "huruf": "ع",
+        "tipe": "MAKHRAJ",
+        "feedback": "Pastikan suara huruf 'Ain (ع) keluar dari tengah tenggorokan."
+      },
+      {
+        "index": 71,
+        "huruf": "ي",
+        "tipe": "MAD",
+        "feedback": "Jangan lupa, bagian 'Mii' dibaca panjang 2 harakat."
+      }
+    ]
+  },
+  {
+    "id": "doa_05",
+    "imgSource": "masuk_km",
+    "title": "Doa Masuk Kamar Mandi",
+    "arabicText": "اَللّٰهُمَّ اِنِّى اَعُوْذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "indoText": "Allaahumma innii a‘uudzu bika minal khubutsi wal khabaaits(i)",
+    "translate": "Dengan nama Allah, ya Allah, aku berlindung kepada-Mu dari godaan setan laki-laki dan setan perempuan (sesuatu yang keji dan menjijikkan)",
+    "audioSource": "doa_masuk_km",
+    "checkpoints": [
+      {
+        "index": 5,
+        "huruf": "ٰ",
+        "tipe": "MAD",
+        "feedback": "Bacaan 'Laa' pada Allahumma harus panjang 2 harakat."
+      },
+      {
+        "index": 21,
+        "huruf": "ع",
+        "tipe": "MAKHRAJ",
+        "feedback": "Pastikan suara huruf 'Ain (ع) keluar dari tengah tenggorokan."
+      },
+      {
+        "index": 25,
+        "huruf": "ذ",
+        "tipe": "MAKHRAJ",
+        "feedback": "Hati-hati, ujung lidah sedikit keluar untuk huruf Dzal (ذ), jangan dibaca Dal (د)."
+      },
+      {
+        "index": 41,
+        "huruf": "خ",
+        "tipe": "MAKHRAJ",
+        "feedback": "Huruf Kha (خ) harus terdengar ada suara serak/menggorok di tenggorokan atas."
+      },
+      {
+        "index": 45,
+        "huruf": "ث",
+        "tipe": "MAKHRAJ",
+        "feedback": "Huruf Tsa (ث) harus lembut, tempelkan ujung lidah ke gigi seri atas."
+      },
+      {
+        "index": 52,
+        "huruf": "خ",
+        "tipe": "MAKHRAJ",
+        "feedback": "Sama seperti sebelumnya, pastikan suara Kha (خ) pada 'Khabaits' terdengar serak."
+      },
+      {
+        "index": 60,
+        "huruf": "ث",
+        "tipe": "MAKHRAJ",
+        "feedback": "Jangan lupa, huruf Tsa (ث) di akhir juga harus lembut ya."
+      }
+    ]
+  }
+]
